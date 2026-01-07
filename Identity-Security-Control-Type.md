@@ -23,3 +23,4 @@ Managers oversee teams of analysts, engineers, or specialists. They ensure daily
 
 **`8. Chief Information Security Officer (CISO)`**
 A C-level executive responsible for overall information security governance and strategy. The CISO leads the organization’s security program, coordinates with other executives (CEO, CIO, COO), ensures regulatory compliance, and makes high-level decisions about risk management and incident response priorities.
+
